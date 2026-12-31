@@ -25,7 +25,7 @@ export const EDUCATION_LIST: EducationItem[] = [
     degree: "B.Tech in Information Technology",
     institution: "Bannari Amman Institute of Technology",
     period: "2023 – 2027",
-    grade: "CGPA: 7.85",
+    grade: "CGPA: 7.73",
     location: "Sathyamangalam, Tamil Nadu",
   },
   {
@@ -39,26 +39,39 @@ export const EDUCATION_LIST: EducationItem[] = [
 
 export const CERTIFICATIONS_LIST: CertificationItem[] = [
   {
-    name: "OCI AI Foundations Associate",
+    name: "SAP Certified: SAP Generative AI Developer",
     status: "Completed",
-    date: "Jun 2026",
+    date: "Oct 2026",
   },
   {
-    // TODO: Verify certification code — confirm whether this is AI-900 (Azure AI Fundamentals) or AI-901
-    name: "Microsoft Azure AI-900",
-    status: "In Progress",
-    date: "Target: Oct 2026",
-    note: "TODO: Verify exam code AI-900 vs AI-901",
+    name: "OCI 2025 AI Foundations Associate",
+    status: "Completed",
+    date: "",
+  },
+  {
+    name: "Microsoft Azure AI Fundamentals",
+    status: "Completed",
+    date: "",
+  },
+  {
+    name: "Wipro TalentNext: Database Solutions Expert",
+    status: "Completed",
+    date: "2026",
   },
   {
     name: "NPTEL Cloud Computing",
     status: "Completed",
-    date: "Completed",
+    date: "",
   },
   {
-    name: "HackerRank JavaScript (Intermediate)",
+    name: "HackerRank JavaScript",
     status: "Completed",
-    date: "Completed",
+    date: "",
+  },
+  {
+    name: "freeCodeCamp Responsive Web Design",
+    status: "Completed",
+    date: "",
   },
 ];
 
